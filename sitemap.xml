@@ -2,11 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://infogbb.org/progetti/rompiamo-il-muro-del-silenzio/</loc>
+    <loc>https://infogbb.org/iniziative/rompiamo-il-muro-del-silenzio/</loc>
   </url><url>
-    <loc>https://infogbb.org/progetti/gazaweb/</loc>
+    <loc>https://infogbb.org/iniziative/gazaweb/</loc>
   </url><url>
-    <loc>https://infogbb.org/progetti/rojava/</loc>
+    <loc>https://infogbb.org/iniziative/rojava/</loc>
+  </url><url>
+    <loc>https://infogbb.org/iniziative/a-fianco-di-vallemaggia-e-mesolcina/</loc>
+  </url><url>
+    <loc>https://infogbb.org/iniziative/a-sud-di-nessun-nord/</loc>
+  </url><url>
+    <loc>https://infogbb.org/iniziative/giu-le-mani-dalle-officine/</loc>
+  </url><url>
+    <loc>https://infogbb.org/iniziative/sport-sotto-assedio/</loc>
   </url><url>
     <loc>https://infogbb.org/</loc>
     <lastmod>2026-11-20T12:00:00+01:00</lastmod>
@@ -353,6 +361,6 @@
     <loc>https://infogbb.org/sgambetto/1991-01-01/</loc>
     <lastmod>1991-01-01T12:00:00+01:00</lastmod>
   </url><url>
-    <loc>https://infogbb.org/progetti/</loc>
+    <loc>https://infogbb.org/iniziative/</loc>
   </url>
 </urlset>

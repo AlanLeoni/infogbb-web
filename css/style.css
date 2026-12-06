@@ -268,7 +268,9 @@ main { flex: 1; }
 .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; margin-block: 2rem 3rem; }
 .project-card { min-width: 0; display: flex; flex-direction: column; border-bottom: 2px solid var(--blue); }
 .project-card__visual { aspect-ratio: 3 / 2; overflow: hidden; background: var(--blue); }
+.project-card__visual--transparent { background: transparent; }
 .project-card__visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.project-card__visual--contain img { object-fit: contain; }
 .project-card__visual--type { position: relative; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(1.25rem, 3vw, 2.25rem); color: white; }
 .project-card__eyebrow { font-family: ui-monospace, Consolas, monospace; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; }
 .project-card__lettering { max-width: 100%; font-size: clamp(1.6rem, 3.5vw, 3rem); line-height: 1.15; font-weight: 750; overflow-wrap: anywhere; }
